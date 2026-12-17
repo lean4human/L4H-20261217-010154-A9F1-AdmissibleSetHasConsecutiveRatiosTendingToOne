@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-010154-A9F1-AdmissibleSetHasConsecutiveRatiosTendingToOne",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "e40aeabd75e9cb4f3315adcedfd979b6f828f2a1815326976f8395a319f05d96",
+      "source": {
+        "revision": "1984b509d04a55876e892310c41a894a5f331fc6",
+        "path": "README.md",
+        "sha256": "f4a011c05ded7a1e224a0d3a9c6489c25b510ba3c0d0008045e6eb7a885625e3",
+        "authors": [
+          "Paul Erdős"
+        ],
+        "locator": "Erdős Problems, Problem 875, the commentary immediately below the main problem, in the sentence beginning “Erdős writes”. It quotes the passage about finding an infinite admissible set whose consecutive term ratios tend to one and cites Erdős’s 1998 chapter.",
+        "prior_credit": "Thomas F. Bloom attributes the relative-gap observation to Paul Erdős and the surrounding problem to Jean-Marc Deshouillers and Paul Erdős."
+      },
+      "reading": {
+        "en": {
+          "statement": "Can the increasing enumeration of an infinite admissible set $A$ satisfy the following limit?\n$$\n\\lim_{n\\to\\infty}\\frac{a_{n+1}}{a_n}=1\n$$",
+          "title": "Can consecutive ratios in an infinite admissible set tend to one? (Erdős Problem 875)",
+          "value": "The target fixes convergence of the full sequence of consecutive ratios under the disjointness requirement for subset sums of unequal cardinalities."
+        },
+        "zh": {
+          "statement": "是否存在无限容许集 $A$，使其递增排列满足以下极限条件？\n$$\n\\lim_{n\\to\\infty}\\frac{a_{n+1}}{a_n}=1\n$$",
+          "title": "无限容许集的相邻项比值能否趋于一（埃尔德什问题 875）",
+          "value": "此目标在不同项数的子集和互不相交的条件下，明确要求整列相邻项比值收敛到一。"
+        }
+      }
+    }
+  }
 }
